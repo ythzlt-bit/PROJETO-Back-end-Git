@@ -1,0 +1,263 @@
+/* Transições globais */
+body { 
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+/* Alinhamento do menu no centro */
+.nav-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Efeito nos cards de produto */
+.card { 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+}
+
+/* Container da imagem do produto */
+.product-image-container {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa; 
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+.product-image-container img { 
+    max-height: 90%; 
+    object-fit: contain; 
+}
+
+/* Ajustes para Modo Escuro */
+[data-bs-theme="dark"] .product-image-container { 
+    background-color: #2b3035 !important; 
+}
+[data-bs-theme="dark"] .card { 
+    background-color: #212529; 
+    border: 1px solid #373b3e; 
+}
+
+
+
+/* Banner Principal (Hero) */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    padding: 3rem 1rem;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('img/BANNER01.jpeg') no-repeat center center; 
+    background-size: cover; 
+    min-height: 400px; 
+    display: flex; 
+    align-items: center;
+}
+
+/* Badges e Sidebar */
+.badge-new {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+}
+
+.filter-sidebar {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+} 
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+/* BOTÃO */
+.abrir {
+    top: 20px;
+    left: 20px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #706004, #bda30f);
+    border: none;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.abrir:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* OVERLAY */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+
+
+
+/* EFEITO HOVER IGUAL CARD */
+.container:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 30px 20px rgba(0,0,0,0.6);
+    border-radius: 12px;
+}
+
+/* FECHAR */
+.fechar {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.fechar:hover {
+    color: #ffffff;
+}
+
+/* LEFT */
+.left {
+    flex: 1;
+   background: linear-gradient(135deg, #706004, #bda30f);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.left h1 {
+    font-size: 34px;
+}
+
+/* RIGHT */
+.right {
+    flex: 1;
+    padding: 50px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #2b3035;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: #343a40;
+}
+
+.tabs button.active {
+    background: linear-gradient(135deg, #705d06, #705d06);
+    color: white;
+}
+
+/* FORM */
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+/* INPUTS (ESTILO LOJA) */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #373b3e;
+    background: #2b3035;
+    color: white;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #705d06;
+    background: #343a40;
+}
+
+/* BOTÃO */
+.form button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #705d06, #705d06);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(#705d06);
+}
+
+/* MSG */
+.msg {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left {
+        padding: 25px;
+    }
+
+    .right {
+        padding: 25px;
+    }
+}

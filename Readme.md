@@ -1,1 +1,1 @@
-sv\adag\sdgShn\dsfnm
+mandando pro git.

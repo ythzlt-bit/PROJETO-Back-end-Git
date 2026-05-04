@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoalStyle | Copa do Mundo 2026</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="shortcut icon" href="img/favicon-16x16.png">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+  </head>
+  <body data-bs-theme="light">
+      
+    <!--Aqui se inicia a navbar-->
+
+    <header class="p-3 text-bg-dark sticky-top">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center position-relative">
+          <a href="/" class="text-white text-decoration-none fw-bold fs-4">GOALSTYLE</a>
+
+          <ul class="nav nav-center d-none d-lg-flex">
+            <li><a href="#" class="nav-link px-3 text-warning fw-bold text-uppercase">Copa 2026</a></li>
+          </ul>
+
+          <div class="d-flex align-items-center ms-auto">
+            <div class="cart-wrapper me-4 position-relative" style="cursor: pointer;">
+              <i class="fas fa-shopping-cart fa-lg text-white"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark" style="font-size: 10px;">0</span>
+            </div>
+            <button class="abrir" onclick="abrir()">login</button>        
+            <div id="theme-toggle" class="text-white ms-4">
+              <i class="fas fa-moon fa-lg"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!---Aqui fecha a navbar-->
+
+
+    <!--Aqui inicia o banner-->
+    <div class="hero-section">
+        <div class="col-md-6 mx-auto">
+          <h1 class="display-4 fw-bold text-uppercase">O Mundo em Campo</h1> 
+          <p class="lead fw-normal">As armaduras oficiais da Copa 2026.</p>
+          <a class="btn btn-warning btn-lg fw-bold px-5 rounded-pill" href="#vitrine">COMPRAR AGORA</a>
+        </div>
+    </div>
+
+    <!--Aqui fecha o banner-->
+
+
+    <!---Aqui inicia os filtros -->
+
+    <main class="container my-5" id="vitrine">
+      <div class="row">
+        <aside class="col-lg-3 d-none d-lg-block">
+          <div class="filter-sidebar">
+            <h5 class="fw-bold text-uppercase mb-4"><i class="fas fa-filter me-2 text-warning"></i>Filtros</h5>
+            <div class="mb-4">
+              <h6 class="fw-bold small text-uppercase border-bottom pb-2">Marca</h6>
+              <div class="form-check my-2">
+                <input class="form-check-input filter-check" type="checkbox" value="nike" id="f-nike">
+                <label class="form-check-label" for="f-nike">Nike</label>
+              </div>
+              <div class="form-check my-2">
+                <input class="form-check-input filter-check" type="checkbox" value="adidas" id="f-adidas">
+                <label class="form-check-label" for="f-adidas">Adidas</label>
+              </div>
+              <div class="form-check my-2">
+                <input class="form-check-input filter-check" type="checkbox" value="puma" id="f-puma">
+                <label class="form-check-label" for="f-puma">Puma</label>
+              </div>
+            </div>
+            <button class="btn btn-outline-secondary btn-sm w-100 fw-bold mt-3" id="clear-filters">LIMPAR FILTROS</button>
+          </div>
+        </aside>
+
+    <!--Aqui inicia a sessao de camisas-->
+
+        <div class="col-lg-9">
+          <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3">
+            <h2 class="fw-bold text-uppercase m-0">Seleções 2026</h2>
+            <span class="text-secondary small" id="product-count">16 Produtos</span>
+          </div>
+          
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4" id="product-grid">
+            
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  
+                  <img src="https://tse2.mm.bing.net/th/id/OIP.n78VwlGoOxsA0VgL37EH1gHaHa?w=640&h=640&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Brasil">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Brasil Home 2026</h6>
+                  <h5 class="fw-bold">R$ 539,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/1024x1024/9972OY1FA2.jpg" class="img-fluid" alt="Argentina">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Argentina Home 2026</h6>
+                  <h5 class="fw-bold">R$ 427,49</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse1.mm.bing.net/th/id/OIP.MGH4f9msZ6zisNTOYAGlrQHaHa?w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="França">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa França Home 2026</h6>
+                  <h5 class="fw-bold">R$ 467,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/800x800/9972P205A2.jpg" class="img-fluid" alt="Alemanha">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Alemanha Home 2026</h6>
+                  <h5 class="fw-bold">R$ 329,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/660x660/9974MU4CA4.jpg" class="img-fluid" alt="Portugal">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Portugal Home 2026</h6>
+                  <h5 class="fw-bold">R$ 439,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/660x660/9972P501A2.jpg" class="img-fluid" alt="Espanha">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Espanha Home 2026</h6>
+                  <h5 class="fw-bold">R$ 449,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse3.mm.bing.net/th/id/OIP.aAopimysdVwZcz3C6hflpgHaHa?w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Inglaterra">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Inglaterra Home 2026</h6>
+                  <h5 class="fw-bold">R$ 279,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/1024x1024/9972PJ14A2.jpg" class="img-fluid" alt="Itália">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Itália Home 2026</h6>
+                  <h5 class="fw-bold">R$ 349,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/660x660/9972OT05A2.jpg" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Japão Home 2026</h6>
+                  <h5 class="fw-bold">R$ 229,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://imgcentauro-a.akamaihd.net/660x660/9972PL07A2.jpg" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa México Home 2026</h6>
+                  <h5 class="fw-bold">R$ 410,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://th.bing.com/th/id/R.768809b9ac2b87ccbc04f6860d3bfba9?rik=PXpAqw9p2TY8dQ&riu=http%3a%2f%2fdcdn.mitiendanube.com%2fstores%2f003%2f877%2f221%2fproducts%2fcamisa-titular-uruguay-2024-home-nike-azul-celeste-masculino-torcedor-futebol-authentic-oficial-copa-america-fifa-selecao-7120872a964864938717206116871922-1024-1024-23e0ef143c6e581dae17222229811380-640-0.webp&ehk=a%2bUlY7PZXCCnrNcdOOAKIfy0DrAT2gm7gjTdFG3kBF4%3d&risl=&pid=ImgRaw&r=0" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Uruguai 2026</h6>
+                  <h5 class="fw-bold">R$ 349,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse3.mm.bing.net/th/id/OIP.F3zrblRlJfGi6N8dLsjAfAHaHa?w=768&h=768&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa EUA Home 2026</h6>
+                  <h5 class="fw-bold">R$ 329,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse1.mm.bing.net/th/id/OIP.iafR7DvHZ3e9ySy_yf3KPAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Holanda 2026</h6>
+                  <h5 class="fw-bold">R$ 299,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col product-item" data-marca="puma">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse4.mm.bing.net/th/id/OIP.rXjirtYwQVVO3jzgODonZAHaHP?w=1600&h=1563&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">PUMA</p>
+                  <h6 class="fw-semibold">Camisa Marrocos 2026</h6>
+                  <h5 class="fw-bold">R$ 349,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col product-item" data-marca="adidas">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://tse4.mm.bing.net/th/id/OIP.OaBCAgi2RCmI9hP_EgGg-QHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">ADIDAS</p>
+                  <h6 class="fw-semibold">Camisa Bélgica 2026</h6>
+                  <h5 class="fw-bold">R$ 389,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col product-item" data-marca="nike">
+              <div class="card h-100 border-0 shadow-sm p-2">
+                <div class="product-image-container rounded">
+                  <img src="https://th.bing.com/th/id/R.a14ba65a4cc0f7a5792733153b663c22?rik=hNVvRVWxkH7cvQ&riu=http%3a%2f%2fdcdn.mitiendanube.com%2fstores%2f003%2f877%2f221%2fproducts%2fcamisa-seleo-da-crocia-home-2223-torcedor-nike-masculina-vermelho-e-branco0-43c07619491a50824216823414919928-1024-1024-c4dc69fb9cfd8ab9de16990426705569-640-0.jpg&ehk=JtgfClup8qnWLpERk2ioerUO%2bD3wl9ux%2fu0TzSA36lg%3d&risl=&pid=ImgRaw&r=0" class="img-fluid">
+                </div>
+                <div class="card-body text-center">
+                  <p class="text-secondary mb-1 small fw-bold">NIKE</p>
+                  <h6 class="fw-semibold">Camisa Croácia 2026</h6>
+                  <h5 class="fw-bold">R$ 399,99</h5>
+                  <button class="btn btn-dark w-100 btn-sm mt-2 text-uppercase">Adicionar</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!--Fechamos a parte das camisa-->
+
+
+    <!--Aqui é a parte dos botoes de baixo-->
+
+    <section class="py-5 border-top border-bottom bg-body-tertiary">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="d-flex flex-column align-items-center">
+              <i class="fas fa-shipping-fast fa-2x text-primary mb-3"></i>
+              <h6 class="fw-bold mb-1">Entrega Rápida</h6>
+              <p class="small text-secondary mb-0">Receba em tempo recorde.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="d-flex flex-column align-items-center">
+              <i class="fas fa-shield-alt fa-2x text-success mb-3"></i>
+              <h6 class="fw-bold mb-1">Compra Garantida</h6>
+              <p class="small text-secondary mb-0">Seu dinheiro sempre seguro.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="d-flex flex-column align-items-center">
+              <i class="fas fa-credit-card fa-2x text-info mb-3"></i>
+              <h6 class="fw-bold mb-1">Até 12x Sem Juros</h6>
+              <p class="small text-secondary mb-0">Aceitamos Pix e Cartões.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="d-flex flex-column align-items-center">
+              <i class="fas fa-undo-alt fa-2x text-warning mb-3"></i>
+              <h6 class="fw-bold mb-1">Devolução Grátis</h6>
+              <p class="small text-secondary mb-0">7 dias para testar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---Aqui fechamos-->
+
+    <!--Aqui inicia o footer,a parte final-->
+    <footer class="container py-5 text-center">
+      <p class="text-secondary">© 2026 GoalStyle. Todos os direitos reservados. <br>
+      Desenvolvido por <strong>Fabian,Tamires,Thiago,Guilherme e Herbert</strong></p>
+    </footer>
+    <!--Aqui fecha o footer-->
+
+
+      <div id="overlay" class="overlay">
+
+        <div class="container">
+
+            <!-- FECHAR -->
+            <span class="fechar" onclick="fechar()">X</span>
+
+            <!-- LADO ESQUERDO -->
+            <div class="left">
+                <h1>Goal Style ⚽</h1>
+                <p>Seu estilo começa aqui.</p>
+            </div>
+
+            <!-- LADO DIREITO -->
+            <div class="right">
+
+                <!-- TABS -->
+                <div class="tabs">
+                    <button id="btnLogin" class="active" onclick="trocar('login')">Login</button>
+                    <button id="btnRegistro" onclick="trocar('registro')">Cadastro</button>
+                    <button id="btnReset" onclick="trocar('reset')">Recuperar</button>
+                </div>
+
+                <!-- LOGIN -->
+                <div id="login" class="form active">
+                    <h2>Entrar</h2>
+
+                    <input id="loginEmail" type="email" placeholder="Email" required>
+                    <input id="loginSenha" type="password" placeholder="Senha" required>
+
+                    <button onclick="login()">Entrar</button>
+                </div>
+
+                <!-- REGISTRO -->
+                <div id="registro" class="form">
+                    <h2>Criar Conta</h2>
+
+                    <input id="nome" type="text" placeholder="Nome" required>
+                    <input id="email" type="email" placeholder="Email" required>
+                    <input id="senha" type="password" placeholder="Senha" required>
+
+                    <button onclick="registrar()">Cadastrar</button>
+                </div>
+
+                <!-- RESET -->
+                <div id="reset" class="form">
+                    <h2>Recuperar Senha</h2>
+
+                    <input id="emailReset" type="email" placeholder="Seu email">
+                    <button onclick="esqueci()">Gerar Token</button>
+
+                    <input id="token" type="text" placeholder="Token recebido">
+                    <input id="novaSenha" type="password" placeholder="Nova senha">
+
+                    <button onclick="resetar()">Atualizar senha</button>
+                </div>
+
+                <!-- MENSAGEM -->
+                <p id="msg" class="msg"></p>
+
+            </div>
+
+        </div>
+
+      </div>
+
+<script src="script.js"></script>
+<script>
+// ===== CARRINHO =====
+const cartBtn = document.querySelector('.cart-wrapper');
+const badge = document.querySelector('.badge');
+
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+// atualiza número ao carregar
+badge.innerText = cart.length;
+
+// adicionar produto
+document.querySelectorAll('.product-item').forEach(prod => {
+  const btn = prod.querySelector('button');
+
+  btn.addEventListener('click', () => {
+    const nome = prod.querySelector('h6').innerText;
+    const preco = prod.querySelector('h5').innerText;
+    const img = prod.querySelector('img').src; // 🔥 AQUI
+
+    cart.push({ 
+      nome, 
+      preco,
+      img // 🔥 AQUI
+    });
+
+    badge.innerText = cart.length;
+
+    localStorage.setItem('cart', JSON.stringify(cart));
+  });
+});
+
+// abrir carrinho
+cartBtn.addEventListener('click', () => {
+  window.location.href = 'carrinho.html';
+});
+</script>
+
+
+
+   <script src="script.js"></script>   
+
+  </body>
+</html>
+
+
