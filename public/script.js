@@ -103,3 +103,25 @@ function resetar() {
         novaSenha: novaSenha.value
     });
 }
+
+
+const map = L.map('map').setView([-22.9068, -43.1729], 11);
+
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap'
+}).addTo(map);
+
+// Loja Centro
+L.marker([-22.9068, -43.1729])
+    .addTo(map)
+    .bindPopup('<b>GoalStyle Centro</b><br>Loja Principal');
+
+// Loja Copacabana
+L.marker([-22.9711, -43.1822])
+    .addTo(map)
+    .bindPopup('<b>GoalStyle Copacabana</b>');
+
+// Loja Tijuca
+L.marker([-22.9249, -43.2336])
+    .addTo(map)
+    .bindPopup('<b>GoalStyle Tijuca</b>');
